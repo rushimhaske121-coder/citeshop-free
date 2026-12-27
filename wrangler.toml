@@ -1,0 +1,16 @@
+name = "citeshop-free"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Optional free Cloudflare D1 database (uncomment after running: npx wrangler d1 create citeshop-db)
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "citeshop-db"
+# database_id = "YOUR_DATABASE_ID_HERE"
+
+# Optional free Google Gemini API key (add via: npx wrangler secret put GEMINI_API_KEY)
+# Never hardcode secrets here!

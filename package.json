@@ -1,0 +1,15 @@
+{
+  "name": "citeshop-free",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free ($0 stack) AI Shopping Readiness Auditor for Shopify & D2C stores — generates scores, /llms.txt, and JSON-LD fixes.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node test/scanner.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
